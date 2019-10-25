@@ -51,7 +51,7 @@
 
 ## Segmentation of Liver using NVIDIA Clara Backend
 
-{% include youtubePlayer.html id=2ZUXOUe30n0 %}
+{% include youtubePlayer.html id="2ZUXOUe30n0" %}
 
 
 
